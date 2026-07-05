@@ -1,0 +1,68 @@
+# ─── Sensitive / Secret Files ────────────────────────────────────────────────
+.env
+*.key
+*.pem
+*.p12
+*.json          # Service-account JSON files (GCP credentials)
+!jobs.json      # Keep sample job data files
+!linkedin_jobs.json
+!india_jobs.json
+
+# Specifically block GCP service-account files
+service_account*.json
+gcp_credentials*.json
+*service_account*.json
+
+# ─── Database ────────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── Python Virtual Environments & Caches ────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ─── Dist / Build ────────────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+
+# ─── Generated / Output Files ────────────────────────────────────────────────
+outputs/
+static/outputs/
+*.pdf
+*.docx
+
+# ─── IDE & OS Files ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Uploaded CV / Resume files ──────────────────────────────────────────────
+*.pdf
+uploads/
+
+# ─── Pytest / Coverage ───────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
